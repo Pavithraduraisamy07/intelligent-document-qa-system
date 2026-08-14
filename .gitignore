@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+
+# Build Outputs
+dist/
+build/
+*.egg-info/
+
+# Environment Variables & Data
+.env
+rag.db
+uploads/
+vector_store/
+*.faiss
+*.pkl
+
+# IDEs and OS
+.vscode/
+.idea/
+.DS_Store
+
+test_venv/

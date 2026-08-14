@@ -1,0 +1,6 @@
+{
+  "name": "Intelligent Document QA System",
+  "description": "Professional AI-powered web application for uploading documents and answering questions using RAG, FAISS vector database, and Groq LLM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
